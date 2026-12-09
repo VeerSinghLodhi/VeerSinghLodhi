@@ -14,25 +14,24 @@
 
 ---
 
-## 🚀 About Me
+## About Me
 
 I build backend APIs and web applications with **Java**, **Spring Boot**, and **React**, while exploring **Generative AI** and **Spring AI**. I enjoy turning practical problems into useful, maintainable software, from clean back-end architecture to smooth front-end experiences.
 
 I'm a B.Tech student specializing in **Machine Learning & Artificial Intelligence** at Babulal Tarabai Institute of Research and Technology (BTIRT), Sagar, MP (2023–2027).
 
-- 💼 Software Developer Intern at **Xansa IT Solutions**, delivering backend APIs across 4 production projects
-- 🌱 Currently deepening my skills in **Spring Boot, Microservices, Spring AI, RAG**, and **Data Structures & Algorithms (C / C++ / Java)**
-- 🤖 Experimenting with **Hugging Face Transformers, vector embeddings and AI agents** inside Spring Boot backends
+- Software Developer Intern at **Xansa IT Solutions**, delivering backend APIs across 4 production projects
+- Currently deepening my skills in **Spring Boot, Microservices, Spring AI, RAG**, and **Data Structures & Algorithms (C / C++ / Java)**
+- Experimenting with **Hugging Face Transformers, vector embeddings and AI agents** inside Spring Boot backends
 - 🏆 **1st Prize, Code Rush**, the annual coding contest at BTIRT
 - 🏆 **1st Prize, Buildathon Hackathon** at BTIRT
-- 💬 Happy to talk about **Java, Spring Boot, React, Generative AI, Web Development, DSA**
-- 📍 Sagar, Madhya Pradesh, India (IST, UTC +5:30)
-- 📫 Reach me at **veerlodhi54@gmail.com**
-- ⚡ Fun fact: I'm funny 😎
+- Happy to talk about **Java, Spring Boot, React, Generative AI, Web Development, DSA**
+- Sagar, Madhya Pradesh, India (IST, UTC +5:30)
+- Reach me at **veerlodhi54@gmail.com**
 
 ---
 
-## 💼 Experience
+## Experience
 
 ### Software Developer Intern · Xansa IT Solutions
 *September 2025 – Present*
@@ -44,20 +43,20 @@ I'm a B.Tech student specializing in **Machine Learning & Artificial Intelligenc
 
 ---
 
-## 🌟 Featured Projects
+## Featured Projects
 
 | Project | Description | Tech Stack | Duration | Link |
 |---|---|---|---|---|
-| **🛒 Jaldi Store** | Grocery / kirana marketplace connecting local merchants with customers through product discovery, ordering and delivery workflows. Team of 3. | Java, Spring Boot, React, Vite, Tailwind CSS, MongoDB, Spring Security, JWT, REST APIs | Jun 2026 – Present | [Play Store](https://play.google.com/store/apps/details?id=com.xits.jaldistore) |
-| **🏥 Health Saathi** | Healthcare application with a Spring Boot backend and a server-rendered web interface. Team of 6. | Java, Spring Boot, MySQL, Spring Security, Thymeleaf, JavaScript | Feb 2026 – Aug 2026 | [Play Store](https://play.google.com/store/apps/details?id=com.healthsaathi.xits) |
-| **🔥 HotOrNot** | Web application with real-time features and Google sign-in. Team of 6. | Java, Spring Boot, Thymeleaf, Google OAuth, Spring Security, PostgreSQL, WebSocket | Jan 2026 – Jul 2026 | [Play Store](https://play.google.com/store/apps/details?id=com.hon.xits) |
-| **🎓 Samvaad** | Role-based platform with separate access tiers for students, faculty and administrators. Team of 4. | Java, Spring Boot, PostgreSQL, Thymeleaf, Spring Security, JavaScript | Sep 2025 – Jan 2026 | [Play Store](https://play.google.com/store/apps/details?id=com.xits.codestudio) |
+| **Jaldi Store** | Grocery / kirana marketplace connecting local merchants with customers through product discovery, ordering and delivery workflows. Team of 3. | Java, Spring Boot, React, Vite, Tailwind CSS, MongoDB, Spring Security, JWT, REST APIs | Jun 2026 – Present | [Play Store](https://play.google.com/store/apps/details?id=com.xits.jaldistore) |
+| **Health Saathi** | Healthcare application with a Spring Boot backend and a server-rendered web interface. Team of 6. | Java, Spring Boot, MySQL, Spring Security, Thymeleaf, JavaScript | Feb 2026 – Aug 2026 | [Play Store](https://play.google.com/store/apps/details?id=com.healthsaathi.xits) |
+| **HotOrNot** | Web application with real-time features and Google sign-in. Team of 6. | Java, Spring Boot, Thymeleaf, Google OAuth, Spring Security, PostgreSQL, WebSocket | Jan 2026 – Jul 2026 | [Play Store](https://play.google.com/store/apps/details?id=com.hon.xits) |
+| **Samvaad** | Role-based platform with separate access tiers for students, faculty and administrators. Team of 4. | Java, Spring Boot, PostgreSQL, Thymeleaf, Spring Security, JavaScript | Sep 2025 – Jan 2026 | [Play Store](https://play.google.com/store/apps/details?id=com.xits.codestudio) |
 
 More repositories (Java Swing, WebSockets, DB systems) are in my [GitHub repositories](https://github.com/VeerSinghLodhi?tab=repositories).
 
 ---
 
-## 🏗️ How I Build Backends
+## How I Build Backends
 
 - I keep Spring Boot **controllers, services and repositories separate**, so teammates can trace business rules and API validation easily
 - **Spring Security** enforces separate permissions for students, faculty and admins (Samvaad)
@@ -67,7 +66,7 @@ More repositories (Java Swing, WebSockets, DB systems) are in my [GitHub reposit
 
 ---
 
-## 🤖 Generative AI & R&D
+## 🤖 Generative AI
 
 Alongside my B.Tech in AI/ML, I experiment with Python, Spring AI and Hugging Face Transformers to see how RAG and vector search fit into Spring Boot backends.
 
@@ -75,7 +74,7 @@ Alongside my B.Tech in AI/ML, I experiment with Python, Spring AI and Hugging Fa
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Languages**
 
@@ -130,7 +129,7 @@ Alongside my B.Tech in AI/ML, I experiment with Python, Spring AI and Hugging Fa
 
 ---
 
-## 🎯 Scope of Interest
+## Scope of Interest
 
 - Java / Spring Boot backend roles
 - Full-stack development (React + Spring)
@@ -139,7 +138,7 @@ Alongside my B.Tech in AI/ML, I experiment with Python, Spring AI and Hugging Fa
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <!-- <p align="center">
 <img src="https://github-readme-stats.vercel.app/api?username=veersinghlodhi&show_icons=true&locale=en&theme=default" alt="veersinghlodhi stats" height="165"/>
@@ -152,7 +151,7 @@ Alongside my B.Tech in AI/ML, I experiment with Python, Spring AI and Hugging Fa
 
 ---
 
-## 🌐 Connect With Me
+## Connect With Me
 
 <p align="left">
 <a href="https://veer.xansa.net" target="_blank">
